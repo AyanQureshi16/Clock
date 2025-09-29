@@ -1,0 +1,60 @@
+ @keyframes neon-pulse {
+            0%, 100% { text-shadow: 0 0 8px rgba(236, 72, 153, 0.8), 0 0 16px rgba(236, 72, 153, 0.6), 0 0 24px rgba(236, 72, 153, 0.4); }
+            50% { text-shadow: 0 0 12px rgba(236, 72, 153, 0.9), 0 0 20px rgba(236, 72, 153, 0.7), 0 0 30px rgba(236, 72, 153, 0.5); }
+        }
+        @keyframes slide-in {
+            0% { opacity: 0; transform: translateY(30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        .neon-text {
+            animation: neon-pulse 1.5s ease-in-out infinite;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+        .separator {
+            margin: 0 0.25rem;
+            color: #ec4899;
+            animation: neon-pulse 1.5s ease-in-out infinite;
+        }
+        .time-unit {
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+        .time-unit:hover {
+            transform: scale(1.1);
+            color: #f9a8d4;
+        }
+        .animate-slide-in {
+            animation: slide-in 1.2s ease-out;
+        }
+        @media (max-width: 640px) {
+            #timeDisplay {
+                font-size: 2rem !important;
+            }
+            .time-unit div:first-child {
+                font-size: 1.25rem !important;
+            }
+            #ampm {
+                font-size: 1rem !important;
+            }
+            #dateDisplay {
+                font-size: 0.75rem !important;
+            }
+        }
+        @media (min-width: 641px) and (max-width: 1024px) {
+            #timeDisplay {
+                font-size: 3rem !important;
+            }
+            .time-unit div:first-child {
+                font-size: 1.75rem !important;
+            }
+            #ampm {
+                font-size: 1.5rem !important;
+            }
+            #dateDisplay {
+                font-size: 1rem !important;
+            }
+        }
